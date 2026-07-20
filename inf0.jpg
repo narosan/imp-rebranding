@@ -1,0 +1,10 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Text on Light" subtitle="content-card surface: text-on-light / text-on-light-secondary" -->
+<html><head><link rel="stylesheet" href="../styles.css"><style>
+body{margin:0;font-family:var(--font-body);background:var(--bg-content-card);display:flex;align-items:center;gap:40px;height:150px;padding:0 32px;box-sizing:border-box}
+.b{font-size:34px;font-weight:900}
+p{font-size:12px;margin:4px 0 0;font-weight:500;text-transform:uppercase;letter-spacing:var(--tracking-wide);color:var(--text-on-light-secondary)}
+</style></head><body>
+<div><div class="b" style="color:var(--text-on-light)">Aa</div><p>primary</p></div>
+<div><div class="b" style="color:var(--text-on-light-secondary)">Aa</div><p>secondary</p></div>
+<div><div class="b" style="color:var(--accent-secondary)">Aa</div><p>accent</p></div>
+</body></html>

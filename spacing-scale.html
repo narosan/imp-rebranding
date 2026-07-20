@@ -1,0 +1,13 @@
+<!-- @dsCard group="Components" viewport="700x130" name="Navigation — Tabs" -->
+<html><head><link rel="stylesheet" href="../../styles.css"><script src="../../_ds_bundle.js"></script></head>
+<body style="margin:0;background:var(--bg-page);padding:24px;box-sizing:border-box;font-family:var(--font-body)">
+<div id="root"></div>
+<script type="text/babel">
+const { Tabs } = window.ImpaktEstDioDesignSystem_478635;
+function Demo(){
+  const [active,setActive] = React.useState('ravin');
+  return React.createElement(Tabs,{active,onChange:setActive,items:[{value:'ravin',label:'MC Ravin'},{value:'duda',label:'Duda Beat'},{value:'zeca',label:'Zeca Flow'}]});
+}
+ReactDOM.createRoot(document.getElementById('root')).render(React.createElement(Demo));
+</script>
+</body></html>

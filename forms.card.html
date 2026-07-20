@@ -1,0 +1,7 @@
+import { ReactNode } from "react";
+
+export interface TagProps {
+  children: ReactNode;
+  /** neutral = outlined; neon = filled accent; purple = filled secondary accent */
+  tone?: "neutral" | "neon" | "purple";
+}

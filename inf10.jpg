@@ -1,0 +1,10 @@
+<!-- @dsCard group="Spacing" viewport="700x170" name="Radius Scale" subtitle="sharp for cards/photos, pill for tags + CTAs" -->
+<html><head><link rel="stylesheet" href="../styles.css"><style>
+body{margin:0;background:var(--bg-page);display:flex;align-items:center;justify-content:center;gap:24px;height:170px;font-family:var(--font-body)}
+.b{width:80px;height:80px;background:var(--color-mint);display:flex;align-items:flex-end;justify-content:center;padding-bottom:8px;font-size:10px;color:var(--text-on-light);font-weight:600}
+</style></head><body>
+<div class="b" style="border-radius:var(--radius-sm)">sm 4</div>
+<div class="b" style="border-radius:var(--radius-md)">md 8</div>
+<div class="b" style="border-radius:var(--radius-lg)">lg 16</div>
+<div class="b" style="border-radius:var(--radius-full);width:80px">full</div>
+</body></html>

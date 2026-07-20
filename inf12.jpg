@@ -1,0 +1,9 @@
+<!-- @dsCard group="Spacing" viewport="700x170" name="Shadow / Glow Tokens" subtitle="card shadow for photography vs neon/purple glow for interactive states" -->
+<html><head><link rel="stylesheet" href="../styles.css"><style>
+body{margin:0;background:var(--bg-page);display:flex;align-items:center;justify-content:center;gap:30px;height:170px}
+.b{width:130px;height:80px;border-radius:var(--radius-md);background:var(--bg-surface);display:flex;align-items:center;justify-content:center;color:var(--text-primary);font-size:11px;font-weight:600}
+</style></head><body>
+<div class="b" style="box-shadow:var(--shadow-card)">shadow-card</div>
+<div class="b" style="box-shadow:var(--shadow-glow-neon)">glow-neon</div>
+<div class="b" style="box-shadow:var(--shadow-glow-purple)">glow-purple</div>
+</body></html>

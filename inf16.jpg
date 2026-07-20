@@ -1,0 +1,6 @@
+<!-- @dsCard group="Type" viewport="700x160" name="56 Italic — Quotes" subtitle="citações e destaques (entrevistas de artistas, p.11)" -->
+<html><head><link rel="stylesheet" href="../styles.css"><style>
+body{margin:0;background:var(--bg-content-card);display:flex;align-items:center;height:160px;padding:0 28px;box-sizing:border-box}
+blockquote{font-family:var(--font-body);font-weight:var(--weight-65-medium);font-style:italic;font-size:var(--fs-body-lg);color:var(--text-on-light);margin:0;line-height:var(--lh-body)}
+cite{display:block;font-style:normal;font-size:11px;text-transform:uppercase;letter-spacing:var(--tracking-wide);color:var(--text-on-light-secondary);margin-top:8px}
+</style></head><body><blockquote>"Quero alguém que entenda o que eu tô construindo."<cite>Lucas A., 21 anos</cite></blockquote></body></html>

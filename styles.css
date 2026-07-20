@@ -1,0 +1,69 @@
+function ValuesSection() {
+  const values = [
+    ['Democratização', 'Acesso à produção musical de qualidade pra todo mundo, independente da grana.'],
+    ['Desenvolvimento Artístico', 'A gente não entrega só faixa — participa da trajetória de cada artista.'],
+    ['Proximidade', 'Atendimento humano, sem formalidade excessiva. A conversa começa pelo artista.'],
+    ['Autenticidade', 'Cada projeto é único. Sem fórmula pronta.'],
+    ['Processo Criativo', 'Os bastidores importam tanto quanto o resultado.'],
+  ];
+  return (
+    <section style={{ padding: 'var(--space-8) var(--container-pad)', maxWidth: 'var(--container-max)', margin: '0 auto', background: 'var(--bg-content-card)', borderRadius: 'var(--radius-lg)' }}>
+      <h2 style={{ margin: '0 0 32px', color: 'var(--text-on-light)', fontFamily: 'var(--font-display)', fontWeight: 'var(--weight-97-black)', fontSize: 'var(--fs-display-md)', textTransform: 'uppercase' }}>O Que Nos Move</h2>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(180px,1fr))', gap: '28px' }}>
+        {values.map(([title, body]) => (
+          <div key={title}>
+            <div style={{ color: 'var(--accent-secondary)', fontFamily: 'var(--font-display)', fontWeight: 'var(--weight-77-bold)', fontSize: '17px', textTransform: 'uppercase', marginBottom: '8px' }}>{title}</div>
+            <div style={{ color: 'var(--text-on-light-secondary)', fontFamily: 'var(--font-body)', fontSize: '14px', lineHeight: 'var(--lh-body)' }}>{body}</div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function Footer({ setPage }) {
+  const { ICONS } = window.SITE_DATA;
+  const { IconButton } = window.ImpaktEstDioDesignSystem_478635;
+  return (
+    <footer style={{ padding: 'var(--space-8) var(--container-pad)', maxWidth: 'var(--container-max)', margin: '0 auto', display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '24px', borderTop: '1px solid var(--border-default)' }}>
+      <img src="../../assets/logo/logo-circle-white.jpg" alt="Impakt Estúdio" style={{ height: '64px', mixBlendMode: 'lighten' }} />
+      <div style={{ color: 'var(--text-secondary)', fontFamily: 'var(--font-body)', fontSize: '13px', display: 'flex', flexDirection: 'column', gap: '4px' }}>
+        <span>Rio de Janeiro — Zona Norte</span>
+        <span>contato@impaktestudio.com.br</span>
+      </div>
+      <div style={{ display: 'flex', gap: '10px' }}>
+        <IconButton icon={ICONS.instagram} label="Instagram" href="https://instagram.com" />
+        <IconButton icon={ICONS.youtube} label="YouTube" href="https://youtube.com" />
+      </div>
+    </footer>
+  );
+}
+
+function App() {
+  const [page, setPage] = React.useState('home');
+  const [artistId, setArtistId] = React.useState('ravin');
+
+  function openArtist(id) {
+    setArtistId(id);
+    setPage('artist');
+  }
+
+  return (
+    <div style={{ background: 'var(--bg-page)', minHeight: '100vh' }}>
+      <Header page={page} setPage={setPage} />
+      {page === 'home' && (
+        <React.Fragment>
+          <Hero setPage={setPage} />
+          <ArtistsSection onOpenArtist={openArtist} />
+          <div style={{ padding: '0 var(--container-pad) var(--space-8)' }}><ValuesSection /></div>
+        </React.Fragment>
+      )}
+      {page === 'artistas' && <ArtistsSection onOpenArtist={openArtist} />}
+      {page === 'artist' && <ArtistDetail artistId={artistId} setArtistId={setArtistId} setPage={setPage} />}
+      {page === 'agendar' && <BookingSection />}
+      <Footer setPage={setPage} />
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(React.createElement(App));

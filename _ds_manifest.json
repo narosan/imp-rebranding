@@ -1,0 +1,43 @@
+@font-face{font-family:"Barlow Condensed";src:url("../assets/fonts/BarlowCondensed-light.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap;}
+@font-face{font-family:"Barlow Condensed";src:url("../assets/fonts/BarlowCondensed-regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:"Barlow Condensed";src:url("../assets/fonts/BarlowCondensed-medium.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap;}
+@font-face{font-family:"Barlow Condensed";src:url("../assets/fonts/BarlowCondensed-semibold.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;}
+@font-face{font-family:"Barlow Condensed";src:url("../assets/fonts/BarlowCondensed-bold.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;}
+@font-face{font-family:"Barlow Condensed";src:url("../assets/fonts/BarlowCondensed-black.woff2") format("woff2");font-weight:900;font-style:normal;font-display:swap;}
+@font-face{font-family:"Barlow Condensed";src:url("../assets/fonts/BarlowCondensed-medium-italic.woff2") format("woff2");font-weight:500;font-style:italic;font-display:swap;}
+
+:root{
+/* Family — substitute for licensed "Swiss 721" (see readme Content/Visual foundations for flag) */
+--font-display:"Barlow Condensed",system-ui,sans-serif;
+--font-body:"Barlow Condensed",system-ui,sans-serif;
+
+/* Weight roles, named after the manual's 6-weight scale (p.21) */
+--weight-97-black:900;   /* 97 Black Condensed — display, títulos e impacto máximo */
+--weight-77-bold:700;    /* 77 Bold Condensed — headers de seção e subtítulos */
+--weight-65-medium:500;  /* 65 Medium — corpo de texto principal */
+--weight-55-roman:400;   /* 55 Roman — texto secundário e descrições */
+--weight-45-light:300;   /* 45 Light — labels, legendas e rodapés */
+--weight-56-italic-style:italic; /* 56 Italic — citações e destaques (use with 65 Medium) */
+
+/* Type scale */
+--fs-display-xl:clamp(3.5rem,9vw,7.5rem); /* @kind font */
+--fs-display-lg:clamp(2.75rem,6vw,5rem); /* @kind font */
+--fs-display-md:clamp(2rem,4vw,3.25rem); /* @kind font */
+--fs-header:clamp(1.5rem,2.4vw,2rem); /* @kind font */
+--fs-body-lg:1.25rem;
+--fs-body:1.0625rem;
+--fs-body-sm:0.9375rem;
+--fs-label:0.8125rem;
+--fs-caption:0.75rem;
+
+--lh-display:0.95; /* @kind font */
+--lh-header:1.1; /* @kind font */
+--lh-body:1.5; /* @kind font */
+--lh-label:1.2; /* @kind font */
+
+/* Tracking — the ESTÚDIO wordmark and nav/eyebrow labels use wide letter-tracking (p.16-19) */
+--tracking-tight:-0.01em;
+--tracking-normal:0;
+--tracking-wide:0.08em;
+--tracking-widest:0.22em;
+}

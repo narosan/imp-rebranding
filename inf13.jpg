@@ -1,0 +1,9 @@
+<!-- @dsCard group="Type" viewport="700x160" name="65 Medium / 55 Roman — Body" subtitle="corpo de texto principal vs texto secundário" -->
+<html><head><link rel="stylesheet" href="../styles.css"><style>
+body{margin:0;background:var(--bg-page);display:flex;gap:28px;height:160px;padding:20px 28px;box-sizing:border-box}
+p{font-family:var(--font-body);margin:0 0 6px;line-height:var(--lh-body)}
+.lbl{font-size:10px;text-transform:uppercase;letter-spacing:var(--tracking-wide);color:var(--text-secondary);margin-bottom:6px}
+</style></head><body>
+<div><div class="lbl">65 Medium</div><p style="color:var(--text-primary);font-weight:var(--weight-65-medium);font-size:var(--fs-body)">A Impakt não entrega apenas faixas — participa da trajetória de cada artista.</p></div>
+<div><div class="lbl">55 Roman</div><p style="color:var(--text-secondary);font-weight:var(--weight-55-roman);font-size:var(--fs-body-sm)">Atendimento humano, próximo e sem formalidade excessiva.</p></div>
+</body></html>

@@ -1,0 +1,5 @@
+<!-- @dsCard group="Type" viewport="700x140" name="77 Bold Condensed — Headers" subtitle="weight 700 — headers de seção e subtítulos" -->
+<html><head><link rel="stylesheet" href="../styles.css"><style>
+body{margin:0;background:var(--bg-page);display:flex;align-items:center;height:140px;padding:0 28px;box-sizing:border-box}
+h2{color:var(--accent-primary);font-family:var(--font-display);font-weight:var(--weight-77-bold);font-size:var(--fs-header);line-height:var(--lh-header);margin:0;text-transform:uppercase}
+</style></head><body><h2>Artistas em Cartaz</h2></body></html>

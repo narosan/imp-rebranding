@@ -1,0 +1,48 @@
+:root{
+/* Brand base — from manual (RGB/CMYK/Pantone p.21) */
+--color-neon:#6EFF00; /* Verde Neon — Pantone 802 C */
+--color-black:#161A13; /* Preto Estúdio — Pantone Black 6 C, dominant bg */
+--color-mint:#D7FFB8; /* Verde Claro — Pantone 366 C, secondary bg / content cards */
+--color-purple:#8A00DA; /* Roxo — Pantone 2665 C, secondary accent */
+--color-white:#FFFFFF;
+
+/* Derived neutrals (not in manual — mixed in oklch from brand hues to stay harmonious) */
+--color-offwhite: oklch(from var(--color-mint) 0.97 0.02 h); /* near-white, mint-tinted, for text on black */
+--color-ink-soft: oklch(from var(--color-black) 0.24 0.02 h); /* elevated black surface */
+--color-ink-softer: oklch(from var(--color-black) 0.30 0.02 h);
+--color-muted-on-dark: oklch(from var(--color-mint) 0.62 0.06 h); /* muted mint-gray for secondary text on black */
+--color-muted-on-light: oklch(from var(--color-black) 0.45 0.02 h);
+--color-error: oklch(0.62 0.19 18); /* derived warm red, matched chroma to --color-purple, brand has no red */
+
+/* Semantic surfaces */
+--bg-page:var(--color-black);
+--bg-surface:var(--color-ink-soft);
+--bg-surface-raised:var(--color-ink-softer);
+--bg-content-card:var(--color-mint);
+--bg-overlay: color-mix(in oklch, var(--color-black) 78%, transparent);
+
+/* Semantic text */
+--text-primary:var(--color-offwhite);
+--text-secondary:var(--color-muted-on-dark);
+--text-on-light:var(--color-black);
+--text-on-light-secondary:var(--color-muted-on-light);
+--text-link:var(--color-neon);
+--text-link-hover:var(--color-white);
+
+/* Semantic accents */
+--accent-primary:var(--color-neon);
+--accent-primary-ink:var(--color-black); /* text/icon color when sitting ON neon */
+--accent-secondary:var(--color-purple);
+--accent-secondary-ink:var(--color-white);
+
+/* Borders */
+--border-default: color-mix(in oklch, var(--color-mint) 22%, transparent);
+--border-strong:var(--color-mint);
+--border-neon:var(--color-neon);
+--border-on-light: color-mix(in oklch, var(--color-black) 25%, transparent);
+
+/* State */
+--state-success:var(--color-neon);
+--state-error:var(--color-error);
+--state-focus-ring: color-mix(in oklch, var(--color-neon) 60%, transparent);
+}

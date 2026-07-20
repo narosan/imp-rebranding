@@ -1,0 +1,13 @@
+<!-- @dsCard group="Type" viewport="700x260" name="Type Scale" subtitle="display-xl → caption" -->
+<html><head><link rel="stylesheet" href="../styles.css"><style>
+body{margin:0;background:var(--bg-page);display:flex;flex-direction:column;justify-content:center;gap:6px;height:260px;padding:0 28px;box-sizing:border-box;font-family:var(--font-display)}
+div{color:var(--text-primary);display:flex;align-items:baseline;gap:10px}
+small{font-family:monospace;font-size:10px;color:var(--text-secondary);width:120px}
+</style></head><body>
+<div><small>display-xl</small><span style="font-size:44px;font-weight:900">Aa</span></div>
+<div><small>display-lg</small><span style="font-size:34px;font-weight:900">Aa</span></div>
+<div><small>header</small><span style="font-size:24px;font-weight:700">Aa</span></div>
+<div><small>body-lg</small><span style="font-size:18px;font-weight:500">Aa</span></div>
+<div><small>body</small><span style="font-size:15px;font-weight:400">Aa</span></div>
+<div><small>label</small><span style="font-size:12px;font-weight:300;letter-spacing:.08em">Aa</span></div>
+</body></html>

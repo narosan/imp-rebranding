@@ -1,0 +1,50 @@
+function ArtistDetail({ artistId, setArtistId, setPage }) {
+  const { Tabs, Tag, IconButton, TrackCard, Button } = window.ImpaktEstDioDesignSystem_478635;
+  const { ARTISTS, ICONS } = window.SITE_DATA;
+  const artist = ARTISTS.find(a => a.id === artistId) || ARTISTS[0];
+  return (
+    <section style={{ padding: 'var(--space-7) var(--container-pad) var(--space-9)', maxWidth: 'var(--container-max)', margin: '0 auto' }}>
+      <span onClick={() => setPage('artistas')} style={{
+        display: 'inline-flex', alignItems: 'center', gap: '6px', cursor: 'pointer', color: 'var(--text-secondary)',
+        fontFamily: 'var(--font-body)', fontSize: '13px', textTransform: 'uppercase', letterSpacing: 'var(--tracking-wide)', marginBottom: '28px',
+      }}>← Todos os artistas</span>
+
+      <div style={{ marginBottom: '28px' }}>
+        <Tabs
+          items={ARTISTS.map(a => ({ value: a.id, label: a.name }))}
+          active={artist.id}
+          onChange={setArtistId}
+        />
+      </div>
+
+      <div style={{ display: 'flex', gap: '40px', flexWrap: 'wrap' }}>
+        <div style={{ width: '280px', height: '280px', flexShrink: 0, borderRadius: 'var(--radius-md)', overflow: 'hidden', background: 'var(--bg-surface)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+          {artist.photo
+            ? <img src={artist.photo} alt={artist.name} style={{ width: '100%', height: '100%', objectFit: 'cover', filter: 'grayscale(1) contrast(1.1)' }} />
+            : <span style={{ fontFamily: 'var(--font-display)', fontWeight: 'var(--weight-97-black)', fontSize: '140px', color: 'var(--bg-surface-raised)' }}>{artist.initial}</span>}
+        </div>
+
+        <div style={{ flex: 1, minWidth: '280px' }}>
+          <h1 style={{ margin: 0, color: 'var(--text-primary)', fontFamily: 'var(--font-display)', fontWeight: 'var(--weight-97-black)', fontSize: 'var(--fs-display-md)', textTransform: 'uppercase', lineHeight: 'var(--lh-display)' }}>{artist.name}</h1>
+          <div style={{ display: 'flex', gap: '6px', margin: '12px 0 20px' }}>
+            {artist.genres.map(g => <Tag key={g}>{g}</Tag>)}
+          </div>
+          <p style={{ color: 'var(--text-secondary)', fontFamily: 'var(--font-body)', fontSize: 'var(--fs-body)', lineHeight: 'var(--lh-body)', maxWidth: '520px' }}>{artist.bio}</p>
+          <div style={{ display: 'flex', gap: '10px', margin: '20px 0 32px' }}>
+            {artist.instagramUrl && <IconButton icon={ICONS.instagram} label="Instagram" href={artist.instagramUrl} />}
+            {artist.spotifyUrl && <IconButton icon={ICONS.spotify} label="Spotify" href={artist.spotifyUrl} />}
+            {artist.youtubeUrl && <IconButton icon={ICONS.youtube} label="YouTube" href={artist.youtubeUrl} />}
+          </div>
+
+          <div style={{ fontFamily: 'var(--font-display)', fontWeight: 'var(--weight-77-bold)', textTransform: 'uppercase', letterSpacing: 'var(--tracking-wide)', color: 'var(--text-primary)', fontSize: '15px', marginBottom: '8px' }}>Faixas</div>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
+            {artist.tracks.map(t => (
+              <TrackCard key={t.title} title={t.title} artist={artist.name} spotifyUrl={t.spotifyUrl} icons={ICONS} />
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+window.ArtistDetail = ArtistDetail;
